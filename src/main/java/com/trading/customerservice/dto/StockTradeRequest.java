@@ -7,6 +7,9 @@ public record StockTradeRequest(
         Ticker ticker,
         Integer price,
         Integer quantity,
-        TradeAction tradeAction
+        TradeAction action
 ) {
+    public Integer totalPrice(){
+        return price * quantity;
+    }
 }
